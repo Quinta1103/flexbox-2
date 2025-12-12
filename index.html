@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+        }
+        #contenedor {
+            align-items: stretch;
+            justify-content: space-between;
+            display: flex;
+            height: 300px;
+            border: 2px solid blue;
+            background-color: aqua;
+            flex-wrap:wrap ;
+        }
+        .hijo {
+            background-color: pink;
+            border: 2px dotted red;
+        }
+        #h1 {
+            width: 100%;
+        }
+        #h2,#h3 {
+            width: 50%;
+        }
+        header {
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-image: url("https://maletek.cl//content/uploads/2025/02/Taller4.jpg");
+        }
+        nav {
+            background-color: brown;
+            padding: 10px;
+            display: flex;
+            justify-content: space-around;
+        }
+        nav a {
+            text-decoration: none;
+            color: white;
+            text-shadow: 3px 3px 3px black;
+        }
+        nav a:hover {
+            font-weight: bold;
+            color: yellow;
+        }
+        nav a:active {
+            color: green;
+            font-weight: bold;
+        }
+        #contenedor-quienes-somos {
+            display: flex;
+            border: 2px solid red;
+            justify-content: space-around;
+        }
+        #texto-quienes-somos,#imagen-quienes-somos {
+            width: 40%;
+            padding: 20px;
+        }
+        .titulo {
+            text-align: center;
+            font-family: Arial, Helvetica, sans-serif;
+            text-shadow: 3px 3px 3px wheat;
+            font-size: 2em;
+            padding: 10px;
+        }
+        section {
+            padding: 5px;
+        }
+        #contenedor-nuestros-clientes {
+            display: flex;
+            border: 2px solid blue;
+            justify-content: space-around;
+        }
+        #nuestros-clientes {
+            background-color:   antiquewhite;
+        }
+        .cliente img {
+            border-radius: 50%;
+            width: 100px;
+            height: 100px;
+        }
+        .cliente {
+            box-shadow: 3px 3px 3px black;
+            width: 25%;
+            background-color: white;
+            border-radius: 5px;
+            text-align: center;
+        }
+        .cliente p {
+            font-style: italic;
+        }
+        #contenedor-donde-estamos {
+            display: flex;
+        }
+        footer {
+            display: flex;
+            background-color: lightslategray;
+            padding: 30px;
+            justify-content: space-around;
+        }
+        footer div {
+            width: 30%;
+        }
+        footer div h2 {
+            text-align: center;
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        footer a {
+            text-decoration: none;
+            color: white;
+        }
+        footer {
+            color: white;
+        }
+        #contenedor-nuestros-servicios {
+            border: 2px solid green;
+            display:flex;
+            flex-wrap: wrap;
+            padding: 10px;
+            justify-content: space-around;
+        }
+        .servicio {
+            width: 33%;
+            border: 2px solid blue;
+            text-align: center;
+        }
+        .servicio img {
+            width: 50%;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Talleres BOSCO</h1>
+    </header>
+    <nav>
+        <a href="#quienes-somos" class="item-menu">Quienes Somos</a>
+        <a href="#donde-estamos" class="item-menu">Dónde Estamos</a>
+        <a href="#nuestros-clientes" class="item-menu">Nuestros Clientes</a>
+        <a href="#contacto" class="item-menu">Contacto</a>
+    </nav>
+    <section id="quienes-somos">
+        <h1 class="titulo">
+            Quienes Somos
+        </h1>
+    </section>
+    <div id="contenedor-quienes-somos">
+        <p id="texto-quienes-somos">
+            Somos una empresa de Alcázar fundada en 1995 por Lorem ipsum dolor sit amet consectetur adipisicing elit. Esse, sapiente! Iste iure, nihil aut, porro eligendi deleniti et autem libero ipsum alias vero accusantium! Deserunt dignissimos explicabo laboriosam optio placeat. Lorem ipsum dolor sit amet consectetur, adipisicing elit. Laborum asperiores, perferendis nesciunt eligendi nulla quo quia assumenda natus fugit, doloremque distinctio nam incidunt nostrum similique rem error omnis. Quae, odit! Dolorem unde a in illo, molestias veniam inventore tempora nulla ea eos necessitatibus ut fugit cum commodi voluptatibus, sequi doloremque tempore atque, animi eum cumque. Dolores iste minima autem ad!
+        </p>
+        <img id="imagen-quienes-somos" src="https://cdn2.hubspot.net/hubfs/500845/Im%C3%A1genes_Post/Septiembre/taller-mecanico.jpg" alt="">
+    </div>
+    <section id="donde-estamos">
+        <h1 class="titulo">
+            Dónde estamos
+        </h1>
+        <div id="contenedor-donde-estamos">
+            <div id="texto-donde-estamos">
+                <p>
+                    Estamos en Avda. De los institutos S/N
+                </p>
+                <p>
+                    13600 Alcázar
+                </p>
+                <p>
+                    Ciudad Real (España)
+                </p>
+            </div>
+            <div id="mapa-donde-estamos">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3083.442383786303!2d-3.224488687871068!3d39.39149657150444!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd69af036cec6af9%3A0x3cb32e283081ecee!2sIES%20Juan%20Bosco!5e0!3m2!1ses!2ses!4v1765355009732!5m2!1ses!2ses" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+    <section id="nuestros-clientes">
+        <h1 class="titulo">
+            Nuestros Clientes
+        </h1>
+        <div id="contenedor-nuestros-clientes">
+            <div class="cliente">
+                <img src="images/images.jpeg" alt="">
+                <p>
+                    Son los mejores y los más baratos
+                </p>
+            </div>
+            <div class="cliente">
+                <img src="images/buyer-persona-branding.jpg" alt="">
+                <p>
+                    Son los mejores y los más baratos
+                </p>
+            </div>
+            <div class="cliente">
+                <img src="images/images.jpg" alt="">
+                <p>
+                    Son los mejores y los más baratos
+                </p>
+            </div>
+        </div>
+    </section>
+    <section id="nuestros-servicios">
+        <h1 class="titulo">
+            <div id="contenedor-nuestros-servicios">
+                <div class="servicio">
+                    <p>
+                        Equilibrado de Ruedas
+                    </p>
+                    <img src="images/llantacars-2019-11-800x823.jpg" alt="">
+                </div>
+                <div class="servicio">
+                    <p>
+                        Cambio de Aceite
+                    </p>
+                    <img src="images/llantacars-2019-11-800x823.jpg" alt="">
+                </div>
+                <div class="servicio">
+                    <p>
+                        Chapa y pintura
+                    </p>
+                    <img src="images/llantacars-2019-11-800x823.jpg" alt="">
+                </div>
+                <div class="servicio">
+                    <p>
+                        Repuestos
+                    </p>
+                    <img src="images/llantacars-2019-11-800x823.jpg" alt="">
+                </div>
+                <div class="servicio">
+                    <p>
+                        Cambio de Chasis
+                    </p>
+                    <img src="images/llantacars-2019-11-800x823.jpg" alt="">
+                </div>
+                <div class="servicio">
+                    <p>
+                        Centralitas
+                    </p>
+                    <img src="images/llantacars-2019-11-800x823.jpg" alt="">
+                </div>
+            </div>
+        </h1>
+    </section>
+    <footer>
+        <div id="redes-sociales">
+            <h2>
+                Redes Sociales
+            </h2>
+            <ul>
+                <li><a href="http://www.facebook.com/talleresbosco">Facebook</a></li>
+                <li><a href="http://www.instagram.com/talleresbosco">Instagram</a></li>
+                <li><a href="http://www.x.com/talleresbosco">X</a></li>
+            </ul>
+        </div>
+        <div id="contacto">
+            <h2>Contacto</h2>
+            <p>
+                <a href="tel:926-457-875">+34 926 457 875</a>
+            </p>
+            <p>
+                <a href="mailto:talleresbosco@gmail.com">Mail: talleresbosco@gmail.com</a>
+            </p>
+            <p>
+                Dirección: Avda. Los Institutos s/n
+            </p>
+        </div>
+        <div id="aviso-legal">
+            <h2>Aviso Legal</h2>
+            <p>Todo el contenido esta protegio por copyright y es propiedad de Talleres Bosco</p>
+        </div>
+    </footer>
+</body>
+</html>
